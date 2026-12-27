@@ -2,6 +2,11 @@
 
 把照片做成会反光的烫金、烫印效果，会产出一张静态图和一份会动的版本：实况live图和视频版。
 
+<p><img src="docs/images/red-church.webp" width="100%" alt="红房子，左边原图，右边烫金后"></p>
+<p><img src="docs/images/coffee-ribbon.webp" width="100%" alt="蝴蝶结咖啡，左边原图，右边烫金后"></p>
+<p><img src="docs/images/temple.webp" width="49%" alt="祈年殿"> <img src="docs/images/lake.webp" width="49%" alt="雪山和湖"></p>
+<p><img src="docs/images/dog.webp" width="57.4%" alt="圣诞狗狗"> <img src="docs/images/poster.webp" width="40.6%" alt="《偶然与想象》海报"></p>
+
 照片只在你自己的电脑上处理，不会上传。
 
 
