@@ -1,6 +1,6 @@
-# 烫金照片 Skill
+# 烫印照片 Skill
 
-把照片做成会反光的烫金、烫印效果，会产出一张静态图和一份会动的版本：实况live图和视频版。
+把照片做成会反光的烫印效果，会产出一张静态图和一份会动的版本：实况live图、视频mp4。
 
 <p><img src="docs/images/red-church.webp" width="100%" alt="红房子，左边原图，右边烫金后"></p>
 <p><img src="docs/images/coffee-ribbon.webp" width="100%" alt="蝴蝶结咖啡，左边原图，右边烫金后"></p>
@@ -23,7 +23,7 @@ python3 -m pip install numpy pillow imageio-ffmpeg
 
 ## 使用
 
-把照片发给 Agent，会先问你要 iPhone 实况图还是安卓视频。
+把照片发给 Agent 后，先选择照片格式，包含 iPhone 实况 live 和视频 mp4 （适配安卓）两个版本，等待出图即可。
 
 ## 使用许可
 
